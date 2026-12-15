@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-15 07:46:01
-! Total count: 29820
+! Version: 2026-12-16 01:25:42
+! Total count: 29828
 
 ###ADtip
 ###ChapterView > .slide-baidu
@@ -1365,7 +1365,7 @@ $popup,3p,domain=76fengyun.com|avsdown.com|downdv.com|downdvs.com|downhhh.com|im
 $script,3p,denyallow=bsgslb.com|bytecdntp.com,domain=m.shuhaige.net
 $script,3p,denyallow=cdn.yinghuazy.xyz|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|cloudflare.net|rabbitstream.net|x.com,_,domain=mxdm.xyz
 $script,3p,denyallow=unpkg.zhihu.com,domain=52niuyan.cc
-$script,3p,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.forum|xunleisou.info|xunleisou.life
+$script,3p,domain=52movieba.com|audio699.com|duboku.info|kan-tv.com|m.supfree.net|mvffm.net|xiaoheimi.cc|xiaoyakankan.com|xunleisou.pics
 $script,3p,domain=cilimao.co|cilimao.one
 $script,3p,domain=colamanga.com
 $script,3p,domain=torkitty.com|torkitty.net|torrentkitty.app|torrentkitty.asia|torrentkitty.cam|torrentkitty.ink|torrentkitty.io|torrentkitty.live|torrentkitty.lol|torrentkitty.net|torrentkitty.one|torrentkitty.tv|torrkitty.com
@@ -19051,6 +19051,7 @@ zzzyk.com###Tinfo
 ||fxxz.com/skin/know/all.js
 ||fy14.cn^
 ||fy1vifdn5.com^
+||fyaxqe5gn.com^
 ||fydisk.com/images/showvip.gif
 ||fyi1v4fcw3.com^
 ||fyosies.icu^
@@ -19984,6 +19985,7 @@ zzzyk.com###Tinfo
 ||hellocenter.xyz^*.mp4$redirect=noopmp4-1s,domain=localmv1.com
 ||hellocenter.xyz^*.mp4$rewrite=abp-resource:blank-mp4,domain=localmv1.com
 ||hellogithub.com/v1/advert/
+||hen0.com/js/commontj01.js
 ||henan.sina.com.cn/iframe/7/
 ||henan100.com/d/file/indexad/
 ||henanqiuzhige.com^
@@ -20108,6 +20110,7 @@ zzzyk.com###Tinfo
 ||hjtedf.xyz^
 ||hk-pub.com/forum/images/2009/gifbanner
 ||hk-pub.com/forum/images/banner/
+||hkai.io^
 ||hkb123.com/plus/show.php
 ||hkcoding.com/chequeconvert/img/grammarly-
 ||hkcoding.com/img/
@@ -20595,6 +20598,7 @@ zzzyk.com###Tinfo
 ||igamepark.biz/ads_output.php
 ||igetnaughty.com^
 ||igexin.com^
+||iggdf88.com^
 ||igidx20u6.com^
 ||ignslkgs.com^
 ||ignulsniy.com^
@@ -21991,6 +21995,7 @@ zzzyk.com###Tinfo
 ||l6.fancyapi.com^
 ||l6906qxga.com^
 ||l6h17ybxe.com^
+||l7n5uc7at.com^
 ||l80ays.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
@@ -24417,6 +24422,7 @@ zzzyk.com###Tinfo
 ||prelandappslab.com^
 ||prelude69.com^
 ||prescription55.top^
+||prescription64.com^
 ||pretension48.top^
 ||prettyvirgin.com/images/banners/
 ||prettyvirgin.com/js/show.html
@@ -27767,6 +27773,7 @@ zzzyk.com###Tinfo
 ||w18.9939.com^
 ||w19lu17a2.com^
 ||w1irjtvdt4.com^
+||w2byxi37n.com^
 ||w2q5p09n8.com^
 ||w2qyyljk71.com^
 ||w3.ting55.com^
@@ -28629,6 +28636,7 @@ zzzyk.com###Tinfo
 ||xlmp4.cc/js/wcount.js
 ||xlmzc.cnjp-exp.com^[uniartisan's Adblock List Lite]
 ||xlog.jd.com^
+||xlppzplwridpru.com^
 ||xlpu.cc/adv/
 ||xls.go.sohu.com^
 ||xlviiirdr.com^
