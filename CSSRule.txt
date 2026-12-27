@@ -223,6 +223,7 @@
 ###widget-quan
 ###wp > .V-video-float
 ###wp > .V-videoFloat
+###wrapA .ad-banner
 ###xinnxi
 ###xqad
 ###xqad1
@@ -1136,7 +1137,6 @@
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="/dasp.php?a="]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[onclick*="棋牌"]
